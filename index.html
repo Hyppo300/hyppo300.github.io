@@ -3,34 +3,68 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Selected web development, WordPress, PHP and automation work by Hajra Hanif.">
-<title>Hajra Hanif | Web Developer</title>
+<meta name="description" content="Hajra Hanif, software developer at HUM Network. Selected work in AI integrations, PHP and MySQL backend systems, WordPress, and Python automation.">
+<meta name="theme-color" content="#111823">
+<title>Hajra Hanif | Software Developer, AI Integrations &amp; Backend Systems</title>
 <style>
-:root{color-scheme:light;--paper:#f8f6f0;--ink:#172b28;--muted:#455752;--accent:#1b6354;--line:#cfd8cf}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,sans-serif}a{color:var(--accent);text-underline-offset:.22em}a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.wrap{width:min(100% - 2rem,65rem);margin:auto}nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.25rem 0;border-bottom:1px solid var(--line)}nav a{font-weight:650}.hero{padding:clamp(3rem,8vw,7rem) 0 3rem}.eyebrow,.tag{color:var(--accent);font-size:.78rem;letter-spacing:.13em;text-transform:uppercase;font-weight:750}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.05}h1{font-size:clamp(3rem,9vw,6.4rem);letter-spacing:-.06em;margin:.12em 0}h2{font-size:clamp(2rem,5vw,3.15rem);margin:.25em 0 .55em;letter-spacing:-.04em}p{margin:.65em 0}h3{font-size:1.2rem;margin:.2rem 0}.intro{max-width:43rem;font-size:clamp(1.03rem,2.5vw,1.3rem);color:var(--muted)}.button{display:inline-block;background:var(--accent);color:white;padding:.65rem 1.15rem;border-radius:.4rem;text-decoration:none;font-weight:650;margin-top:.65rem}.work{padding:2rem 0 3rem;border-top:1px solid var(--line)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem}.card{display:flex;flex-direction:column;background:#fffdf8;border:1px solid var(--line);border-radius:.7rem;padding:1.25rem}.card p{color:var(--muted)}.card a{font-weight:650;margin-top:auto;padding-top:.45rem}.contact{border-top:1px solid var(--line);padding:2rem 0 3rem}.contact a+a{margin-left:1.2rem}footer{padding:1rem 0;border-top:1px solid var(--line);color:var(--muted)}
+:root{color-scheme:dark;--bg:#111823;--panel:#172232;--line:#35445a;--white:#f2f5f9;--soft:#bac8d9;--accent:#96f0cd;--warm:#f1d29c;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font:16px/1.65 system-ui,sans-serif}a{color:var(--accent);text-underline-offset:.22em}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--warm);outline-offset:4px}.wrap{width:min(calc(100% - 2.5rem),70rem);margin-inline:auto}.skip{position:absolute;top:-5rem;left:1rem;background:var(--bg);padding:.5rem;z-index:1}.skip:focus{top:1rem}.site-head{border-bottom:1px solid var(--line)}nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0}nav ul{display:flex;flex-wrap:wrap;gap:.45rem 1.4rem;list-style:none;padding:0;margin:0}nav a{text-decoration:none;font-size:.9rem;color:var(--soft)}nav a:hover{color:var(--accent)}.brand{display:inline-flex;gap:.75rem;align-items:center;color:var(--white);font-weight:750}.monogram{font:700 .82rem var(--mono);padding:.55rem;border:1px solid var(--line);border-radius:.35rem;color:var(--accent)}
+.hero{background:radial-gradient(ellipse at 88% 0%,#1d3540,transparent 64%)}.hero-inner{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:clamp(2rem,6vw,6rem);align-items:center;padding-block:clamp(3rem,8vw,6rem)}.eyebrow,.kicker,.type,.step small{font:700 .76rem/1.5 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}h1,h2,h3,p{margin:0}h1{font-size:clamp(2.7rem,7vw,5.25rem);letter-spacing:-.07em;line-height:1.02;margin:.35rem 0 .7rem}h2{font-size:clamp(2rem,5vw,3.25rem);letter-spacing:-.055em;line-height:1.08;margin:.3rem 0 .7rem}h3{font-size:1.2rem;line-height:1.28}.role{font-size:clamp(1.18rem,2.8vw,1.6rem);font-weight:700;color:var(--accent);line-height:1.35}.lede,.section-intro{color:var(--soft);margin-top:1rem;max-width:62ch}.actions{display:flex;gap:.65rem;flex-wrap:wrap;margin-top:1.4rem}.btn,button{display:inline-flex;align-items:center;justify-content:center;min-height:2.75rem;padding:.55rem 1rem;border:1px solid var(--line);border-radius:.45rem;background:transparent;color:var(--white);font:600 .9rem/1.35 system-ui,sans-serif;text-decoration:none;cursor:pointer}.btn-primary,button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#0d2925}.btn:hover,button:hover{border-color:var(--accent)}.hero-panel,.card,.skill,.contact{background:var(--panel);border:1px solid var(--line);border-radius:.8rem}.hero-panel{padding:clamp(1rem,3vw,1.5rem)}.hero-panel ul{margin:.65rem 0 0;padding:0;list-style:none}.hero-panel li{padding:.75rem 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1.8rem 1fr;gap:.65rem}.hero-panel li span{font:500 .8rem/1.9 var(--mono);color:var(--warm)}.hero-panel li small{display:block;color:var(--soft);font-size:.86rem}
+.section{padding-block:clamp(2.6rem,6vw,4.6rem);border-top:1px solid var(--line)}.ai-grid,.project-grid,.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.4rem}.step,.card,.skill{padding:1.2rem}.step{border-top:2px solid var(--accent);background:#152533;border-radius:0 0 .65rem .65rem}.step h3,.card h3{margin:.4rem 0 .55rem}.step p,.card p,.skill p,.timeline p,.contact p{color:var(--soft);font-size:.94rem}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card{display:flex;flex-direction:column;min-width:0}.card .type{color:var(--warm)}.tags{display:flex;gap:.35rem;flex-wrap:wrap;list-style:none;padding:0;margin:.9rem 0}.tags li{font-size:.76rem;padding:.15rem .48rem;border:1px solid var(--line);border-radius:.3rem;color:var(--soft)}details{margin-top:auto;border-top:1px solid var(--line);padding-top:.65rem}summary{cursor:pointer;color:var(--accent);font-weight:650;font-size:.9rem}details p{margin:.5rem 0 .2rem}.card .public-link{display:inline-block;margin-top:.5rem}.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.1rem}.filters[hidden],[hidden]{display:none!important}.count{font-size:.82rem;color:var(--soft);min-height:1.35em;margin-top:.5rem}.skill h3{margin-bottom:.55rem}.timeline{list-style:none;padding:0;margin:1.3rem 0 0}.timeline li{padding:.85rem 0 .85rem 1.05rem;border-left:2px solid var(--line)}.time{display:block;color:var(--accent);font:.8rem/1.6 var(--mono)}.contact{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;padding:clamp(1.15rem,4vw,2.25rem);gap:1rem}.contact address{font-style:normal;overflow-wrap:anywhere}.contact address a{display:block;font-weight:700;margin-top:.3rem}.foot{color:var(--soft);font-size:.85rem;padding:1rem 0 2rem;border-top:1px solid var(--line)}
+@media(max-width:740px){.hero-inner,.contact{grid-template-columns:1fr}.ai-grid,.skills{grid-template-columns:1fr}.hero-inner{gap:1.6rem}}@media(max-width:540px){.wrap{width:calc(100% - 2rem)}.project-grid{grid-template-columns:1fr}.brand .monogram{display:none}nav ul{gap:.35rem .75rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="wrap"><nav aria-label="Main"><strong>Hajra Hanif</strong><a href="#contact">Contact</a></nav></header>
-<main class="wrap">
-<section class="hero" aria-labelledby="home-title">
-<p class="eyebrow">Web developer · Rawalpindi, Pakistan</p>
-<h1 id="home-title">Hajra Hanif</h1>
-<p class="intro">I build PHP and MySQL applications, maintain WordPress news sites, and automate newsroom workflows with Python.</p>
-<a class="button" href="#projects">See my work</a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><nav class="wrap" aria-label="Main">
+<a class="brand" href="#top"><span class="monogram" aria-hidden="true">HH</span>Hajra Hanif</a>
+<ul><li><a href="#ai">AI work</a></li><li><a href="#work">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav></header>
+<main id="main">
+<section class="hero" id="top" aria-labelledby="title"><div class="wrap hero-inner">
+<div><p class="eyebrow">HUM Network · Rawalpindi, Pakistan</p><h1 id="title">Hajra Hanif</h1><p class="role">Software Developer | AI Integrations &amp; Backend Systems</p>
+<p class="lede">I build and support production applications in PHP and MySQL, integrate AI APIs into newsroom and business workflows, and automate repetitive work with Python.</p>
+<div class="actions"><a class="btn btn-primary" href="mailto:hajrahanif300@gmail.com">Email me</a><a class="btn" href="#work">Explore my projects</a></div></div>
+<aside class="hero-panel" aria-label="At a glance"><p class="kicker">At a glance</p><ul>
+<li><span aria-hidden="true">01</span><div><strong>3+ years in production development</strong><small>Web applications and internal tools at HUM Network</small></div></li>
+<li><span aria-hidden="true">02</span><div><strong>AI APIs in real workflows</strong><small>Vision API for visitor intake; ChatGPT API for news</small></div></li>
+<li><span aria-hidden="true">03</span><div><strong>Backend through deployment</strong><small>PHP, MySQL, REST APIs, Git, and Microsoft Azure</small></div></li>
+</ul></aside>
+</div></section>
+<section id="ai" class="section wrap" aria-labelledby="ai-title">
+<p class="kicker">Applied AI</p><h2 id="ai-title">How I use AI in my work</h2><p class="section-intro">My focus is on integrating AI into software people already use, whether that means cutting down on manual entry or adding a tool to a newsroom workflow.</p>
+<div class="ai-grid">
+<article class="step"><small>01 / Vision AI</small><h3>Visitor intake</h3><p>Integrated a vision API into a visitor registration system to extract fields from ID-card images and reduce manual typing.</p></article>
+<article class="step"><small>02 / ChatGPT API</small><h3>Newsroom tools</h3><p>Built a Python-based portal that retrieves news and uses the ChatGPT API to rephrase it through a web interface.</p></article>
+<article class="step"><small>03 / Engineering practice</small><h3>Review before shipping</h3><p>I use AI assistants for PHP and SQL debugging, test cases, and documentation. I manually verify outputs before deployment.</p></article>
+</div></section>
+<section id="work" class="section wrap" aria-labelledby="work-title">
+<p class="kicker">Selected projects</p><h2 id="work-title">What I built and maintained</h2><p class="section-intro">A look at the AI integrations, business systems, and newsroom tools I’ve worked on at HUM Network.</p>
+<div class="filters" hidden role="group" aria-label="Filter projects"><button type="button" data-filter="all" aria-pressed="true">All projects</button><button type="button" data-filter="ai" aria-pressed="false">AI integrations</button><button type="button" data-filter="backend" aria-pressed="false">Backend systems</button><button type="button" data-filter="web" aria-pressed="false">Web &amp; publishing</button></div>
+<p class="count" id="project-count" aria-live="polite" hidden></p>
+<div class="project-grid">
+<article class="card" data-topics="ai backend"><p class="type">01 / AI integration</p><h3>Visitor Management System</h3><p>Built a visitor registration system and integrated a vision AI API to extract information from ID-card images, reducing manual data entry.</p><ul class="tags"><li>PHP</li><li>MySQL</li><li>Vision AI API</li><li>Azure</li></ul><details><summary>My contribution</summary><p>I built the registration workflow and connected it to the image extraction API.</p></details></article>
+<article class="card" data-topics="backend"><p class="type">02 / Business systems</p><h3>Production House Management System (PHMS)</h3><p>Developed an internal system to manage agreements with writers, directors, production houses, and other talent, and track post-production workflows.</p><ul class="tags"><li>PHP</li><li>MySQL</li><li>Azure</li></ul><details><summary>My contribution</summary><p>I built functionality for agreement management and tracking work through post-production.</p></details></article>
+<article class="card" data-topics="ai web"><p class="type">03 / AI integration</p><h3>AI News Portal</h3><p>Developed a Python-based web portal that retrieves news content and uses the ChatGPT API to rephrase it.</p><ul class="tags"><li>Python</li><li>ChatGPT API</li><li>Web frontend</li></ul><details><summary>My contribution</summary><p>I developed the portal and integrated the API into the news content workflow.</p></details></article>
+<article class="card" data-topics="backend"><p class="type">04 / Backend development</p><h3>CEGA Training &amp; Incubation Portal</h3><p>Built the backend for tracking trainees, instructors, courses, batches, startups, and incubation and co-working spaces.</p><ul class="tags"><li>PHP</li><li>MySQL</li><li>Git</li><li>Azure</li></ul><details><summary>My contribution and public overview</summary><p>I built the backend that manages the program’s operational records.</p><a class="public-link" href="https://www.cega.com.pk/training">View the CEGA program overview</a></details></article>
+<article class="card" data-topics="web"><p class="type">05 / Publishing operations</p><h3>HUM English &amp; Urdu News Sites</h3><p>Maintain two production WordPress news sites, troubleshooting issues and keeping them responsive and available during traffic spikes.</p><ul class="tags"><li>WordPress</li><li>PHP</li><li>Performance</li><li>Azure</li></ul><details><summary>My contribution</summary><p>My work covers maintenance, security, performance, and uptime for the English and Urdu websites.</p></details></article>
+<article class="card" data-topics="web backend"><p class="type">06 / Python automation</p><h3>News Ticker Distribution</h3><p>Built Python automation to send news tickers to reporters through the Nayatel app and WhatsApp groups.</p><ul class="tags"><li>Python</li><li>Workflow automation</li></ul><details><summary>My contribution</summary><p>I automated the distribution step so tickers no longer had to be sent manually through that workflow.</p></details></article>
+</div></section>
+<section id="experience" class="section wrap" aria-labelledby="experience-title"><p class="kicker">Experience &amp; skills</p><h2 id="experience-title">From build to production</h2>
+<ol class="timeline"><li><span class="time">Feb 2026 – Present</span><h3>Web Developer · HUM Network</h3><p>Build, deploy, and support production PHP/MySQL applications and maintain WordPress sites. My work includes PHMS, the visitor system, CEGA, and a dashboard for monitoring news-channel ratings and GRPs.</p></li><li><span class="time">Sep 2023 – Feb 2026</span><h3>Junior Programmer · HUM Network</h3><p>Developed PHP/MySQL functionality, built the HUM News Android app with React Native and Firebase, and developed the AI News Portal.</p></li></ol>
+<div class="skills"><article class="skill"><h3>Backend &amp; data</h3><p>PHP, MySQL, SQL, REST APIs, Python</p></article><article class="skill"><h3>AI &amp; automation</h3><p>ChatGPT API, vision AI API, prompt engineering, Python automation</p></article><article class="skill"><h3>Web &amp; cloud</h3><p>WordPress, JavaScript, HTML/CSS, Microsoft Azure, Git, React Native, Firebase</p></article></div>
 </section>
-<section id="projects" class="work" aria-labelledby="work-title">
-<p class="eyebrow">Portfolio</p><h2 id="work-title">Selected work</h2>
-<div class="grid">
-<article class="card"><span class="tag">WordPress</span><h3>HUM News websites</h3><p>I maintain the English and Urdu WordPress news sites at HUM Network, with a focus on troubleshooting, performance, and uptime during traffic spikes.</p></article>
-<article class="card"><span class="tag">PHP · MySQL</span><h3>CEGA training portal</h3><p>I built backend features for managing records for trainees, instructors, courses, and startups.</p><a href="https://www.cega.com.pk/training">CEGA program overview</a></article>
-<article class="card"><span class="tag">Python · OpenAI API</span><h3>Newsroom automation</h3><p>I built a Python workflow to distribute news tickers to reporters. In a separate news portal, I integrated the OpenAI API to rephrase retrieved articles.</p></article>
-</div>
-</section>
-<section id="contact" class="contact" aria-labelledby="contact-title">
-<h2 id="contact-title">Get in touch</h2>
-<a href="https://www.linkedin.com/in/hajra-hanif-b3604a204/">LinkedIn</a><a href="https://github.com/Hyppo300">GitHub</a>
-</section>
-</main>
-<footer class="wrap">Hajra Hanif</footer>
-</body>
-</html>
+<section id="contact" class="section wrap" aria-labelledby="contact-title"><div class="contact"><div><p class="kicker">Contact</p><h2 id="contact-title">Let’s talk about your team</h2><p>Reach out about software development, backend, WordPress, or AI integration roles.</p></div><address><a href="mailto:hajrahanif300@gmail.com">hajrahanif300@gmail.com</a><a href="https://github.com/Hyppo300">GitHub · Hyppo300</a></address></div></section>
+</main><footer class="wrap foot">Hajra Hanif · Software Developer</footer>
+<script>
+const filters=document.querySelector('.filters'),cards=[...document.querySelectorAll('.project-grid .card')],count=document.querySelector('#project-count');
+filters.hidden=false;count.hidden=false;count.textContent=cards.length+' projects';
+filters.addEventListener('click',event=>{
+ const active=event.target.closest('button[data-filter]');if(!active)return;
+ for(const button of filters.querySelectorAll('button'))button.setAttribute('aria-pressed',String(button===active));
+ let visible=0;
+ for(const card of cards){card.hidden=active.dataset.filter!=='all'&&!card.dataset.topics.split(' ').includes(active.dataset.filter);if(!card.hidden)visible++;}
+ count.textContent=visible+(visible===1?' project':' projects');
+});
+</script>
+</body></html>
